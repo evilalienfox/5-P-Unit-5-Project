@@ -25,6 +25,9 @@ Select TWO Additional Features to Add
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jacquard+12&display=swap" rel="stylesheet">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jacquard+12+Charted&display=swap" rel="stylesheet">
 
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
@@ -43,33 +46,60 @@ background-size: cover;
     #theme { 
 
       color:rgb(88, 3, 3);
-      background-color:rgba(0, 0, 0, 0.548); }
+      background-color:rgba(83, 67, 67, 0.548); 
+    font-size: 30px;}
 
     
 
     .first-sentence { 
 
       color: rgb(102, 12, 12); 
-      font-size: 30px;
+      font-size: 50px;
       font-family: "Jacquard 12", system-ui;
   font-weight: 400;
   font-style: normal;
 }
-    
-
-
-h1 { 
-
-  background-color: rgba(255, 228, 196, 0.466); 
+     h1 {
+        background-color: rgba(255, 228, 196, 0.466); 
 justify-content: center;
+font-family: "Jacquard 12 Charted", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+  overflow: hidden; /* Ensures the content is not revealed until the animation */
+  border-right: .15em solid rgb(66, 1, 1); /* The typwriter cursor */
+  white-space: nowrap; /* Keeps the content on a single line */
+  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+  letter-spacing: 0.05em; /* Adjust as needed */
+  animation: 
+    typing 3.5s steps(40, end),
+    blink-caret .75s step-end infinite;
+}
+
+/* The typing effect */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* The typewriter cursor effect */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: rgb(88, 2, 2); }
+}
+
+
+
+p{
+
+
 font-family: "UnifrakturCook", cursive;
   font-weight: 700;
   font-style: normal;
- 
 }
 
 .rule{ 
-  font-size: 20px;
+  font-size: 40px;
   font-family: "Jacquard 12", system-ui;
   font-weight: 400;
   font-style: normal;
@@ -93,6 +123,9 @@ font-family: "UnifrakturCook", cursive;
 <div id="theme"> 
    
   <p> 
+
+    🃜🃚🃖🃁🂭🂺
+    
     <span class=first-sentence> Theme: the last supper </span>
     <br>
 
